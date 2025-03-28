@@ -929,3 +929,12 @@ function fixup_common_out_dir() {
         mkdir -p ${common_out_dir}
     fi
 }
+
+function export_host_overrides() {
+    export BUILD_USERNAME=build-user
+    export BUILD_HOSTNAME=build-host
+    echo "BUILD_USERNAME=$BUILD_USERNAME"
+    echo "BUILD_HOSTNAME=$BUILD_HOSTNAME"
+}
+
+export_host_overrides
